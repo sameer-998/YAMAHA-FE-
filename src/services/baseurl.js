@@ -1,0 +1,1 @@
+export const baseUrl= " https://yamaha-be-w2co.onrender.com"
